@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Resolution: phone down by 10 p.m. At 10:04 on Jan 1 my screen-time report "
-    "said, '4 minutes down, 3 hours 56 to go' — read in bed, at full brightness."
+    "I resolved to save $20 a week, $1,040 a year; on Jan 3 my bank texted: "
+    "'Coffee $6, pastry $5, tip $9 — congratulations, week 1 is fully spent.'"
 )
 
 
