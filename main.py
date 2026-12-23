@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "My resolution was cooking at home 30 nights in January; on Jan 2 my "
-    "fridge said, 'We have 14 sauces and no food,' so takeout became dinner 1 of 29."
+    "Resolution: phone down by 10 p.m. At 10:04 on Jan 1 my screen-time report "
+    "said, '4 minutes down, 3 hours 56 to go' — read in bed, at full brightness."
 )
 
 
