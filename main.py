@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "I resolved to save $20 a week, $1,040 a year; on Jan 3 my bank texted: "
-    "'Coffee $6, pastry $5, tip $9 — congratulations, week 1 is fully spent.'"
+    "My resolution was no takeout for 31 days; on Jan 2 the app whispered "
+    "'We miss you' with 29% off, so I ordered two dinners and called it saving."
 )
 
 
